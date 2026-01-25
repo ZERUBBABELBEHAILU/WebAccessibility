@@ -23,6 +23,12 @@
       <form method="post" action="https://freecodecamp.org/practice-project/accessibility-quiz">
         <section role="region" aria-labelledby="student-info">
           <h2 id="student-info">Student Info</h2>
+          <div class="student-badge">
+            <div class="badge-icon" role="img" aria-label="Graduation cap icon">
+              <span aria-hidden="true">🎓</span>
+            </div>
+            <p class="badge-text">Certified Student</p>
+          </div>
           <div class="info">
             <label for="student-name">Name:</label>
             <input type="text" name="student-name" id="student-name" />
