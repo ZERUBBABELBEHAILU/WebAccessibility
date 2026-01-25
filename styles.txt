@@ -53,3 +53,28 @@ h2 {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.student-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.badge-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge-text {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+  font-family: Verdana, Tahoma;
+}
